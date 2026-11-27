@@ -1,15 +1,5 @@
 # Instrucciones de trabajo del backend
 
-## Alcance y referencia
-
-Este repositorio contiene solamente el BFF: NestJS, TypeScript y Axios.
-Seguir la estructura y la forma de trabajo del ejercicio KFCMac del profesor Araya:
-https://github.com/saferayar/kfcmacbff
-
-La base conserva archivos genericos Algo. No implementar funcionalidades
-ni completar los esqueletos hasta que el enunciado lo requiera.
-El endpoint `GET /hello` sirve para comprobar el arranque.
-
 ## Antes de modificar
 
 - Leer el enunciado y revisar los archivos existentes y `package.json`.
@@ -218,3 +208,13 @@ npm run test:e2e -- --runInBand
 
 Para cambios solo de documentacion, comprobar rutas, referencias y contenido.
 Al terminar, resumir los cambios, lo comprobado y lo que quede pendiente.
+
+## Alcance y referencia
+
+Este repositorio contiene solamente el BFF: NestJS, TypeScript y Axios.
+Seguir la estructura y la forma de trabajo del ejercicio KFCMac del profesor Araya:
+https://github.com/saferayar/kfcmacbff
+
+La base conserva archivos genericos Algo. No implementar funcionalidades
+ni completar los esqueletos hasta que el enunciado lo requiera.
+El endpoint `GET /hello` sirve para comprobar el arranque.
